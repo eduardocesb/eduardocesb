@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="200" viewBox="0 0 880 200" role="img" aria-labelledby="bannerTitle bannerDesc">
-  <title id="bannerTitle">Carlos Eduardo — Software Engineer &amp; Competitive Programmer</title>
-  <desc id="bannerDesc">Dark mode GitHub profile banner for Carlos Eduardo (eduardocesb)</desc>
+  <title id="bannerTitle">Carlos Eduardo (Dadinho) — Software Engineer &amp; Competitive Programmer</title>
+  <desc id="bannerDesc">Dark mode GitHub profile banner for Carlos Eduardo (Dadinho) (eduardocesb)</desc>
   <defs>
     <linearGradient id="bgDark" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0b1120"/>
@@ -83,7 +83,7 @@
       <text x="0" y="54" fill="#38bdf8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600" letter-spacing="1.2">@EDUARDOCESB</text>
 
       <!-- Main Name -->
-      <text x="0" y="98" fill="#f8fafc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.6">Carlos Eduardo</text>
+      <text x="0" y="98" fill="#f8fafc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-0.5">Carlos Eduardo <tspan fill="#94a3b8" font-weight="500">(Dadinho)</tspan></text>
 
       <!-- Subtitle -->
       <text x="0" y="130" fill="#cbd5e1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="400">Software Engineer @ Google  ·  Algorithms &amp; Competitive Programming</text>

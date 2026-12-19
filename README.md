@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-    <img alt="Carlos Eduardo — Software Engineer @ Google · Algorithms & Competitive Programming" src="./assets/banner-dark.svg" width="100%" />
+    <img alt="Carlos Eduardo (Dadinho) — Software Engineer @ Google · Algorithms & Competitive Programming" src="./assets/banner-dark.svg" width="100%" />
   </picture>
 
   <br />
@@ -23,7 +23,7 @@
 
 ## 👋 About Me
 
-Hi, I'm **Carlos Eduardo** (`@eduardocesb`) — a software engineer at **Google** from **São Raimundo Nonato, Piauí, Brazil**, passionate about **algorithms**, **data structures**, and **competitive programming**.
+Hi, I'm **Carlos Eduardo (Dadinho)** (`@eduardocesb`) — a software engineer at **Google** from **São Raimundo Nonato, Piauí, Brazil**, passionate about **algorithms**, **data structures**, and **competitive programming**.
 
 - 🧠 Enjoy tackling algorithmic problems across online judges (Codeforces, LeetCode, SPOJ, UVa, Neps Academy, OBI, and Maratona de Programação).
 - 💻 Primarily code in **C++** and **Python** for algorithmic problem solving, and work across **C#**, **Java**, **C**, **Swift**, and **PHP**.
